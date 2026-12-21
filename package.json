@@ -1,10 +1,10 @@
 {
   "name": "rat_server",
   "version": "1.0.0",
-  "description": ">=18",
+  "description": "",
   "main": "index.js",
   "engines": {
-    "node": "16.13.2"
+    "node": ">=18"
   },
   "scripts": {
     "start": "node server.js"
